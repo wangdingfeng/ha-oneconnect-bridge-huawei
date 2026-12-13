@@ -785,7 +785,7 @@ class GatewayManager:
             return self._runtimes[config.serial]
         if len(self._runtimes) >= MAX_GATEWAY_INSTANCES:
             raise GatewayLimitError(
-                f"OneConnect Bridge supports at most {MAX_GATEWAY_INSTANCES} "
+                f"OneConnect Bridge HW supports at most {MAX_GATEWAY_INSTANCES} "
                 "gateway instances"
             )
         runtime = GatewayRuntime(config, self.broker)

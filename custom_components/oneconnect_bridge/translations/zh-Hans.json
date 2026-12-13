@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "添加 OneConnect Bridge 网关",
+        "title": "添加 OneConnect Bridge HW 网关",
         "description": "选择用于华为局域网配对的 IPv4 网卡。配对时请在华为智慧生活中手动输入 8 位 PIN。",
         "data": {
           "interface_ip": "配对网卡 IPv4 地址"
@@ -60,17 +60,17 @@
       "message": "子设备映射配置重载失败：{error}"
     },
     "unknown_gateway": {
-      "message": "未知的 OneConnect Bridge 网关：{serial}"
+      "message": "未知的 OneConnect Bridge HW 网关：{serial}"
     }
   },
   "common": {
-    "gateway_limit_title": "OneConnect Bridge 网关数量超限",
+    "gateway_limit_title": "OneConnect Bridge HW 网关数量超限",
     "gateway_limit_message": "已达到最多 {limit} 个独立网关实例。请删除一个已有网关后再添加。\n\n{error}",
-    "mapping_not_loaded_title": "OneConnect Bridge 子设备配置",
+    "mapping_not_loaded_title": "OneConnect Bridge HW 子设备配置",
     "mapping_not_loaded_message": "网关 `{serial}` 的子设备配置未加载：\n\n{error}\n\n请修正 mapping.yaml 后点击“重载子设备配置”。",
-    "mapping_not_reloaded_title": "OneConnect Bridge 子设备配置",
+    "mapping_not_reloaded_title": "OneConnect Bridge HW 子设备配置",
     "mapping_not_reloaded_message": "网关 `{serial}` 的子设备配置未重载：\n\n{error}\n\n旧配置仍保持运行，请修正 mapping.yaml 后再次重载。",
-    "pairing_title": "OneConnect Bridge 配对",
+    "pairing_title": "OneConnect Bridge HW 配对",
     "pairing_message": "网关：**`{serial}`** 正在等待配对。\n\n# PIN：{pin}\n\n请打开华为智慧生活，选择添加网关并手动输入 PIN。"
   },
   "options": {

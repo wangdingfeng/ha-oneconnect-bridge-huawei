@@ -5,10 +5,10 @@
 ---
 
 <p align="center">
-  <img src="custom_components/oneconnect_bridge/brand/icon.png" alt="OneConnect Bridge" width="160" />
+  <img src="custom_components/oneconnect_bridge/brand/icon.png" alt="OneConnect Bridge HW" width="160" />
 </p>
 
-<h1 align="center">OneConnect Bridge</h1>
+<h1 align="center">OneConnect Bridge HW</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Home%20Assistant-Custom%20Integration-41BDF5" alt="Home Assistant Custom Integration" />
@@ -16,7 +16,7 @@
 
 ## 项目说明
 
-OneConnect Bridge 是一个运行在 Home Assistant 中、基于 OneConnect 技术栈并对接华为私有业务链路的 Python 网关实现。
+OneConnect Bridge HW 是一个运行在 Home Assistant 中、基于 OneConnect 技术栈并对接华为私有业务链路的 Python 网关实现。
 
 它以标准华为父网关身份接入华为智慧生活，再将 HA 实体映射为子设备注册到华为云端；集成负责父网关配对、云端会话、子设备注册、状态同步和上下行控制，HA 侧通过每个网关独立的 YAML 配置选择华为产品模型和服务映射。
 
@@ -38,8 +38,8 @@ OneConnect Bridge 是一个运行在 Home Assistant 中、基于 OneConnect 技�
 通过 HACS 安装：
 
 1. 打开 `HACS → 集成`，点击右上角菜单并选择“自定义存储库”。
-2. 添加仓库地址 `https://github.com/duanyudan86/ha-oneconnect-bridge`，类型选择 `Integration`。
-3. 搜索并下载 `OneConnect Bridge`。
+2. 添加仓库地址 `https://github.com/wangdingfeng/ha-oneconnect-bridge-huawei`，类型选择 `Integration`。
+3. 搜索并下载 `OneConnect Bridge HW`。
 4. 重启 Home Assistant。
 
 手动安装：
@@ -55,7 +55,7 @@ config/custom_components/oneconnect_bridge/
 在 Home Assistant 中选择：
 
 ```text
-设置 → 设备与服务 → 添加集成 → OneConnect Bridge
+设置 → 设备与服务 → 添加集成 → OneConnect Bridge HW
 ```
 
 配置流中手动选择用于局域网配对的 IPv4 网卡。集成会为该实例生成独立的网关序列号，并启动配对监听。
@@ -93,7 +93,7 @@ config/custom_components/oneconnect_bridge/
 
 ### 6. 网关故障处理
 
-如果某个网关发生意外故障而无法使用，请先备份该网关对应序列号目录下已经配置的 `mapping.yaml` 文件，再在 HA 中删除对应序列号的 OneConnect Bridge 网关，最后重新添加网关。删除前请务必完成备份，否则已配置的子设备映射可能丢失。
+如果某个网关发生意外故障而无法使用，请先备份该网关对应序列号目录下已经配置的 `mapping.yaml` 文件，再在 HA 中删除对应序列号的 OneConnect Bridge HW 网关，最后重新添加网关。删除前请务必完成备份，否则已配置的子设备映射可能丢失。
 
 ## 相关项目
 

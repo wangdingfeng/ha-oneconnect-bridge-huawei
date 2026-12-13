@@ -1,5 +1,5 @@
 {
-  "domain": "oneconnect_bridge",
+  "domain": "oneconnect_bridge_hw",
   "name": "OneConnect Bridge HW",
   "version": "1.0.0",
   "config_flow": true,

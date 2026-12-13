@@ -1,6 +1,6 @@
 from __future__ import annotations
 
-DOMAIN = "oneconnect_bridge"
+DOMAIN = "oneconnect_bridge_hw"
 
 CONF_INTERFACE_IP = "interface_ip"
 CONF_MAC = "mac"

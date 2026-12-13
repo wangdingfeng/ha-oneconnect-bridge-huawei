@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <img src="custom_components/oneconnect_bridge/brand/icon.png" alt="OneConnect Bridge HW" width="160" />
+  <img src="custom_components/oneconnect_bridge_hw/brand/icon.png" alt="OneConnect Bridge HW" width="160" />
 </p>
 
 <h1 align="center">OneConnect Bridge HW</h1>
@@ -45,7 +45,7 @@ OneConnect Bridge HW 是一个运行在 Home Assistant 中、基于 OneConnect �
 手动安装：
 
 ```text
-config/custom_components/oneconnect_bridge/
+config/custom_components/oneconnect_bridge_hw/
 ```
 
 重启 Home Assistant。
@@ -74,10 +74,10 @@ config/custom_components/oneconnect_bridge/
 每个父网关都有独立的运行时配置：
 
 ```text
-.storage/oneconnect_bridge/gateways/<gateway_serial>/mapping.yaml
+.storage/oneconnect_bridge_hw/gateways/<gateway_serial>/mapping.yaml
 ```
 
-首次添加网关时，集成会从 [default_mapping.yaml](custom_components/oneconnect_bridge/default_mapping.yaml) 复制样例。集成默认仅支持华为为 Home Assistant 构建的专属物模型，按示例填写 `device_type`、启用的服务和对应 HA 实体即可。
+首次添加网关时，集成会从 [default_mapping.yaml](custom_components/oneconnect_bridge_hw/default_mapping.yaml) 复制样例。集成默认仅支持华为为 Home Assistant 构建的专属物模型，按示例填写 `device_type`、启用的服务和对应 HA 实体即可。
 
 如需使用自定义物模型，请自行查阅相关资料，并在配置文件中显式配置对应子设备的注册信息。由此产生的不可控因素及法律责任由您自行承担。
 
@@ -89,7 +89,7 @@ config/custom_components/oneconnect_bridge/
 
 ### Narwal 扫地机器人扩展
 
-当前源码为 `narwal_r` 的云鲸 J5（产品 ID `2O9P`）提供以下 Bridge 适配能力，示例映射位于 `custom_components/oneconnect_bridge/default_mapping.yaml` 的 `vacuum_002`：
+当前源码为 `narwal_r` 的云鲸 J5（产品 ID `2O9P`）提供以下 Bridge 适配能力，示例映射位于 `custom_components/oneconnect_bridge_hw/default_mapping.yaml` 的 `vacuum_002`：
 
 - `action`：将云端动作值映射到 vacuum 的开始、暂停、停止和回充操作；`contract.custom` 可按绑定实体序号调用按钮。
 - `battery`：读取绑定的电量 sensor 并上报。

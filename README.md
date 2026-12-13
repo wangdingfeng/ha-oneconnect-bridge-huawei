@@ -87,6 +87,20 @@ config/custom_components/oneconnect_bridge/
 
 完成配置后点击网关设备上的“重载子设备配置”。
 
+### Narwal 扫地机器人扩展
+
+当前源码为 `narwal_r` 的云鲸 J5（产品 ID `2O9P`）提供以下 Bridge 适配能力，示例映射位于 `custom_components/oneconnect_bridge/default_mapping.yaml` 的 `vacuum_002`：
+
+- `action`：将云端动作值映射到 vacuum 的开始、暂停、停止和回充操作；`contract.custom` 可按绑定实体序号调用按钮。
+- `battery`：读取绑定的电量 sensor 并上报。
+- `gear`：将吸力档位映射到 select 选项；`option_values` 配置云端整数与选项名之间的关系。
+- `mode`：支持 climate 和 select 实体，因此可映射 Narwal 的清扫模式。
+- `narwalCmd`：使用 `contract.topics` 白名单，将 Narwal 命令 topic 转成 HA 服务调用。可配置按钮、select，以及 `narwal_r.clean_preset` 和 `narwal_r.run_imported_preset` 服务路由；动态服务参数可从请求 payload 读取。
+
+`action.custom` 和 `narwalCmd.topics` 中的序号都按绑定列表从 0 开始。例如 Narwal 示例依次绑定 vacuum、清洗拖布按钮、烘干拖布按钮、定位按钮、集尘按钮，再绑定湿度、清扫模式和吸力 select。使用时应将示例中的 `*.example_*` 实体 ID 替换成 HA 实际实体 ID；不要直接把示例 ID 当作设备实体使用。
+
+`narwalCmd` 只执行配置中明确列出的 topic。它接受请求中的 `topic`、`cmd` 或 `command` 字段（也支持部分嵌套形式）；华为端实际 payload 结构若不同，需要按抓到的报文调整映射。目前地图摄像头图像和华为 `getMap` 协议尚未接入；耗材、故障等也需要对应实体和服务适配器后才能映射。
+
 ### 5. 贡献服务适配器
 
 服务适配器的贡献规则、真实投影验收，以及华为全量 IoT 目录和 Profile 的查询方法见 [服务适配器贡献说明](docs/service-adapter-contributing.md)。

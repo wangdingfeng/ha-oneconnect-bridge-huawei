@@ -69,6 +69,10 @@ config/custom_components/oneconnect_bridge_hw/
 
 父网关上线后，HA 才创建网关实体；此时可以看到在线状态、网关序列号和子设备数量。
 
+### 与旧版 OneConnect Bridge 并行安装
+
+本版本使用独立的 HA 域名 `oneconnect_bridge_hw`，旧版仍使用 `oneconnect_bridge`。两者可以同时安装；配置条目、实体设备标识和 `.storage` 数据目录互相独立。请将本仓库作为 HACS 自定义集成源添加后，单独安装 **OneConnect Bridge HW** 并按新集成流程添加网关。旧版集成和设备条目无需删除；映射配置不会自动从旧版复制到新版。
+
 ### 4. 配置并注册子设备
 
 每个父网关都有独立的运行时配置：

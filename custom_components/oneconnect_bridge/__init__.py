@@ -236,7 +236,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
         except Exception:
             forwarded_entries.discard(entry.entry_id)
             _LOGGER.exception(
-                "Unable to create OneConnect Bridge entities for %s",
+                "Unable to create OneConnect Bridge HW entities for %s",
                 runtime.serial,
             )
 

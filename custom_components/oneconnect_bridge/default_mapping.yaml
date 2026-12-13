@@ -357,8 +357,8 @@ children:
               "clean/set_mop_humidity": [5, select, select_option, {option_values: {0: dry, 1: normal, 2: wet}}]
               "clean/set_clean_mode": [6, select, select_option, {option_values: {1: sweep, 2: mop, 3: sweep_and_mop, 4: sweep_then_mop}}]
               "clean/set_fan_level": [7, select, select_option, {option_values: {0: quiet, 1: standard, 2: strong, 3: max}}]
-              "clean/start_room_task": [0, narwal_r, clean_preset, {areas: "$payload.example_01", mode: "$payload.example_02", water_level: "$payload.example_03", passes: "$payload.example_04"}]
-              "clean/run_imported_preset": [0, narwal_r, run_imported_preset, {preset_id: "$payload.example_05"}]
+              "clean/start_room_task": [0, narwal_r, clean_preset, {areas: "$payload.areas", mode: "$payload.mode", water_level: "$payload.water_level", passes: "$payload.passes"}]
+              "clean/run_imported_preset": [0, narwal_r, run_imported_preset, {preset_id: "$payload.preset_id"}]
     bindings:
       - sid: action
         entities: [vacuum.example_01, button.example_01, button.example_02, button.example_03, button.example_03_empty_dustbin]

@@ -2,7 +2,7 @@
   "config": {
     "step": {
       "user": {
-        "title": "Add OneConnect Bridge gateway",
+        "title": "Add OneConnect Bridge HW gateway",
         "description": "Select the IPv4 network interface for Huawei LAN pairing. Enter the 8-digit PIN manually in Huawei Smart Life during pairing.",
         "data": {
           "interface_ip": "Pairing network IPv4 address"
@@ -60,17 +60,17 @@
       "message": "The child-device mapping could not be reloaded: {error}"
     },
     "unknown_gateway": {
-      "message": "Unknown OneConnect Bridge gateway: {serial}"
+      "message": "Unknown OneConnect Bridge HW gateway: {serial}"
     }
   },
   "common": {
-    "gateway_limit_title": "OneConnect Bridge gateway limit reached",
+    "gateway_limit_title": "OneConnect Bridge HW gateway limit reached",
     "gateway_limit_message": "The maximum of {limit} independent gateway instances has been reached. Remove an existing gateway before adding another.\n\n{error}",
-    "mapping_not_loaded_title": "OneConnect Bridge child-device configuration",
+    "mapping_not_loaded_title": "OneConnect Bridge HW child-device configuration",
     "mapping_not_loaded_message": "Child-device configuration for gateway `{serial}` was not loaded:\n\n{error}\n\nFix mapping.yaml and select \"Reload child-device configuration\".",
-    "mapping_not_reloaded_title": "OneConnect Bridge child-device configuration",
+    "mapping_not_reloaded_title": "OneConnect Bridge HW child-device configuration",
     "mapping_not_reloaded_message": "Child-device configuration for gateway `{serial}` was not reloaded:\n\n{error}\n\nThe previous configuration remains active. Fix mapping.yaml and try again.",
-    "pairing_title": "OneConnect Bridge pairing",
+    "pairing_title": "OneConnect Bridge HW pairing",
     "pairing_message": "Gateway: **`{serial}`** is waiting for pairing.\n\n# PIN: {pin}\n\nOpen Huawei Smart Life, select Add gateway, and enter the PIN manually."
   },
   "options": {
